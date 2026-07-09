@@ -1,0 +1,11 @@
+x=("Corinthians1","Corinthians2","Corinthians3","Corinthians4","Corinthians5","Corinthians6","Corinthians8","Corinthians9","Corinthians10")
+y=("Corinthians11","Corinthians12","Corinthians13","Corinthians14","Corinthians15","Corinthians16","Corinthians17","Corinthians18","Corinthians19","Porcada")
+tabela=x+y
+print("TABELA DO BRASILEIRAO")
+print(tabela)
+print("OS CINCO PRIMEIRO COLOCADOS")
+print(tabela[0:6])
+print("EM ORDEM ALFABETICA")
+print(sorted(tabela))
+print("ONDE A PORCADA ESTA")
+print(tabela.index("Porcada"))

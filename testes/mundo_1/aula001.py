@@ -1,0 +1,5 @@
+nome=input("Qual seu nome?:")
+idade=input("Sua idade?")
+peso=input("Voce pesa quantos kgs?")
+print("Prazer",nome,"vi que você tem",idade,"anos e pesa",peso,"kgs")
+print("Topzera!")
